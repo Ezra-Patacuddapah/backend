@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Environment variables file
+.env
+
+# Log files
+*.log
+npm-debug.log*
+
+# Mac OS hidden files
+.DS_Store
+
+# TypeScript build files (if using TypeScript)
+dist/
+build/
+
+# IDE specific files
+.vscode/
+.idea/
